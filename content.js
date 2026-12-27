@@ -156,8 +156,8 @@ window.PORTFOLIO_CONTENT = {
     ],
     "exhibition": {
       "year": "2026",
-      "description": "G-STAR 전시 예정",
-      "project": "The Battle Arena · FPS"
+      "description": "G-STAR 출품",
+      "project": "The Battle Arena (팀 퀘친자들) · FPS"
     },
     "capabilities": [
       {
